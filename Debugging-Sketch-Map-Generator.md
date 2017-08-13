@@ -9,4 +9,6 @@ If for any reason you are having problems with the plugin please follow these st
 
 ![](https://d26dzxoao6i3hh.cloudfront.net/items/3V461Q3B0w2w3i2s2X46/Screen%20Shot%202017-08-13%20at%2010.13.01%20PM.2S2x3c1X1h3r.png)
 
-7. Open an issue with your screenshot and some information like Sketch version, plugin version, operating system version.
+Or if you prefer you  can select all the results, copy and paste them to TextEdit and send me the text file.
+
+7. Open an issue with your screenshot (or text file) and some information like Sketch version, plugin version, operating system version.
