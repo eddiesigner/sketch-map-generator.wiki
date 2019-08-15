@@ -12,4 +12,4 @@ It should look like this:
 
 As the Mapbox website says, you must save your new token somewhere else before leaving that page, otherwise you won't see it again. I recommend you to paste it right away into the plugin settings.
 
-To save it just open Sketch and go to `Plugins/Map Generator/Enter your Mapbox token and your Mapbox username...` or just press <kbd>shift</kbd>+<kbd>cmd</kbd>+<kbd>u</kbd>
+To save it just open Sketch and go to `Plugins/Map Generator/Enter your Mapbox token and username...` or just press <kbd>shift</kbd>+<kbd>cmd</kbd>+<kbd>u</kbd>
